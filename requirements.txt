@@ -1,0 +1,54 @@
+# Core UI & Voice
+customtkinter>=5.2.0    # Modern UI widgets
+SpeechRecognition>=3.9.0 # STT - Use a recent version
+PyAudio>=0.2.11         # Microphone access (install manually first!)
+pyttsx3>=2.90           # Offline TTS (Default)
+
+# Feature: API Calls & System
+requests>=2.28.0        # API calls (Weather, News)
+psutil>=5.9.0           # System stats
+newsapi-python>=0.2.7   # NewsAPI integration
+
+# Feature: File Handling & Export
+fpdf>=1.7.2             # PDF chat export
+PyMuPDF>=1.20.0         # PDF text extraction (package name: pymupdf)
+python-docx>=1.0.0      # DOCX text extraction (check latest version)
+
+# Feature: Object Detection (Optional)
+opencv-python>=4.6.0    # Object Detection via cv2
+numpy>=1.21.0           # Required by OpenCV and others
+
+# Feature: Summarization & File Search (Optional, heavy install)
+transformers>=4.20.0    # Summarization pipeline
+scikit-learn>=1.0.0     # File search (TF-IDF)
+# Choose ONE backend for Transformers:
+torch>=1.12.0           # PyTorch backend (Recommended)
+# tensorflow>=2.9.0     # OR TensorFlow backend
+
+# Feature: AI Fallback
+google-generativeai>=0.4.0 # Gemini AI model
+
+# Feature: Screenshot
+PyAutoGUI>=0.9.53       # Screenshots
+
+# Feature: New Additions
+pyperclip>=1.8.2        # Clipboard interaction
+wikipedia>=1.4.0        # Wikipedia summaries
+pycaw>=20230121        # System volume control (Windows only, install via pip) - Uncomment if needed
+# Ensure you have the correct C++ Build Tools for pycaw on Windows
+
+# Windows Specific (Optional, if using SAPI or for pycaw sometimes)
+pywin32>=304            # Needed for SAPI TTS, some pycaw interactions
+
+# Optional TTS (If using gTTS)
+gTTS>=2.3.0
+
+
+# --- Installation Notes ---
+# 1. Install PyAudio MANUALLY first (check online guides for your OS).
+# 2. (Recommended) Use a virtual environment: python -m venv venv && source venv/bin/activate (or .\venv\Scripts\activate)
+# 3. Install base requirements: pip install customtkinter SpeechRecognition pyttsx3 requests psutil newsapi-python fpdf PyMuPDF python-docx PyAutoGUI pyperclip wikipedia google-generativeai Pillow # Pillow needed by CTkImage
+# 4. Install Optional Heavy Deps: pip install opencv-python numpy scikit-learn transformers torch # (or tensorflow)
+# 5. Install pycaw (Windows): pip install pycaw # (May require VS C++ Build Tools)
+# 6. Install pywin32 (Windows): pip install pywin32
+# 7. Fill API keys/verify paths in config.py. Create assets folder if using icons.
