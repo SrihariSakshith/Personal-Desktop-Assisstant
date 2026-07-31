@@ -35,7 +35,7 @@ This is a Python-based personal desktop assistant that uses voice commands and t
 
 1. Run the application:
    ```bash
-   streamlit run main.py
+   streamlit run main_app.py
    ```
 2. Interact with the assistant using the microphone or text input.
 
